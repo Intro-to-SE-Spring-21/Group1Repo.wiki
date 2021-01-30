@@ -22,7 +22,7 @@ Task Breakdown:
 
 Acceptance Test:
 * Confirm the email/phone provided is right.
-* A register user must be able to log in to PetBook and start exploring the features.
+* A registered user must be able to log in to PetBook and start exploring the features.
 
 ## User Story 2: Uploading Pictures
 Users must be able to upload pictures of their pets to the PetBook.
