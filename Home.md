@@ -30,8 +30,11 @@ Acceptance Test:
 ## User Story 2: Uploading Pictures
 Users must be able to upload pictures of their pets to the PetBook.
 **Priority: High**
+
 **Risk: Medium**
+
 **Story Points: 4**
+
 **Core Feature**
 
 Sub Stories:
@@ -51,8 +54,11 @@ Acceptance Test:
 ## User Story 3: Users activities in PetBook
 Users must be able to like, comment, and share pet pictures of other users added as friends.
 **Priority: High**
+
 **Risk: Medium**
+
 **Story Points: 4**
+
 **Core Feature**
 
 Sub Stories:
