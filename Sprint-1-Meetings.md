@@ -5,3 +5,6 @@
 * Discussed the PetBook project in detail.
 * Assigned useful learning materials to every member for the project.
 * Planned to meet again on Friday, January 29 at 5:30 pm.
+
+## Friday, January 29, 2021, at 5:30 pm
+* Discussed the user stories.
