@@ -4,8 +4,11 @@
 Users must be able to sign up using their Name, Date of birth, and phone number/email or log in through Facebook, Google, or other valid accounts.
                 
 **Priority: High**
+
 **Risk: Medium**
+
 **Story Points: 4**
+
 **Core Feature**
 
 Sub Stories:
