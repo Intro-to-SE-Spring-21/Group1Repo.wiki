@@ -54,8 +54,8 @@ Acceptance Test:
 
 ## User Story 3: Users activities in PetBook
 Users must be able to like, comment, and share pet pictures of other users added as friends.
-**Priority: High**
 
+**Priority: High**
 
 **Risk: Medium**
 
