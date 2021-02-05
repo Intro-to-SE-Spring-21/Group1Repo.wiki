@@ -1,7 +1,7 @@
 # User Stories
 
-## User Story 1: Sign up/Login
-Users must be able to sign up using their Name, Date of birth, and phone number/email or log in through Facebook, Google, or other valid accounts.
+## User Story 1: Sign up
+Users must be able to sign up using their Name, Date of birth, and phone number/email.
                 
 **Priority: High**
 
@@ -14,13 +14,12 @@ Users must be able to sign up using their Name, Date of birth, and phone number/
 Sub Stories:
 
 * The password set during the sign-up must be at least 8 characters long including 1 uppercase letter, special character, and 1 number with remember password option for the next log-in. 
-* As a user, I must be able to securely login using my Facebook or Google account.
+* As a user, I must be able to securely log in and stay logged in for 24 hours until I log out intentionally.
 
 Task Breakdown:
 * Make a sign-up page for users signing up for the first time.
 * Create text boxes to input username, password, email/phone for sign up.
 * The conditions for the password must be matched, otherwise an error message is displayed.
-* Make a clickable interface just underneath the sign-up page that clearly shows users can either log in through Facebook or Google account.
 * Create a database to store all users' information.
 
 Acceptance Test:
