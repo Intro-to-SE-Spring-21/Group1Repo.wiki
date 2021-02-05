@@ -8,4 +8,4 @@
 
 ## Friday, January 29, 2021, at 5:30 pm
 * Discussed the user stories.
-* Planned to meet soon. 
+* Planned to meet on February 5, 2021, at 7 pm.
