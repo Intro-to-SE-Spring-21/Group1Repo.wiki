@@ -1,7 +1,7 @@
 # Friday, 5th February 2021
 * Met at a discord meeting at 7:00 pm.
 * Discussed assignments to complete for Sprint 2.
-*Nishan(Leader) assigned everyone tasks to complete on February 12. 
+* Nishan(Leader) assigned everyone tasks to complete on February 12. 
 > Andrew, Patrick, and Matthew will work on class and sequence diagrams for each user story.
 > Nishan will review each diagram and edit it if necessary before uploading it to GitHub. 
 > Nishan will start the technical part. He will start building the login page. 
