@@ -13,4 +13,6 @@
 * Planned every important aspect of user stories and sub-stories.
 * The meeting lasted for 50 minutes.
 * Planned to meet on February 5, 2021, at 7 pm to discuss tasks for sprint 2.
+* Finished everything assigned for sprint 1 after the meeting.
+
 
