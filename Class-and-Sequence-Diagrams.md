@@ -1,7 +1,7 @@
 # Class and Sequence Diagrams
 
 
-User Story I:
+User Story 1:
 
 https://github.com/Intro-to-SE-Spring-21/Group1Repo/blob/main/Class%26Sequence_Diagrams/classdiagramuserstoryI.jpg
 
