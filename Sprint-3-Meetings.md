@@ -6,9 +6,16 @@
 * Scheduled another meeting for 5th March at 7:00 pm.
 
 
-# Friday, 25th March 2021
+# Friday, 5th March 2021
 * Met at a discord meeting at 7:00 pm.
 * Updated each other's work.
 * Team is facing difficulties in user stories 2 and 3.
 * Finish user stories 2 and 3 before the next meetings.
 * Scheduled another meeting for 10th March at 7:00 pm.
+
+#Wednesday, 10th March 2021
+* Met at a discord meeting at 7:00 pm.
+* Updated each other's work.
+* Team is facing difficulties in user stories 2 and 3. It is not been resolved yet. 
+* Finish user stories 2 and 3 before the next meetings.
+* Scheduled another meeting for 13th March at 7:00 pm.
