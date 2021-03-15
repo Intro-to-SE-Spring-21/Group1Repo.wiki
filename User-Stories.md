@@ -12,9 +12,9 @@ Users must be able to sign up using their name and email.
 **Core Feature**
 
 Sub Stories:
-
-* The password set during the sign-up must be at least 8 characters long including 1 uppercase letter, special character, and 1 number with remember password option for the next log-in. 
-* As a user, I must be able to securely log in and log out intentionally.
+ 
+* As a user, I must be able to securely log in after the signup and log out intentionally.
+* As a user, I must be able to login using the same email and password after I log out.
 
 Task Breakdown:
 * Make a sign-up page for users signing up for the first time.
