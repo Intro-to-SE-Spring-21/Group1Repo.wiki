@@ -1,7 +1,7 @@
 # User Stories
 
 ## User Story 1: Sign up
-Users must be able to sign up using their Name, Date of birth, and phone number/email.
+Users must be able to sign up using their name and email.
                 
 **Priority: High**
 
@@ -14,20 +14,20 @@ Users must be able to sign up using their Name, Date of birth, and phone number/
 Sub Stories:
 
 * The password set during the sign-up must be at least 8 characters long including 1 uppercase letter, special character, and 1 number with remember password option for the next log-in. 
-* As a user, I must be able to securely log in and stay logged in for 24 hours until I log out intentionally.
+* As a user, I must be able to securely log in and log out intentionally.
 
 Task Breakdown:
 * Make a sign-up page for users signing up for the first time.
-* Create text boxes to input username, password, email/phone for sign up.
+* Create text boxes to input username, password, email for sign up.
 * The conditions for the password must be matched, otherwise an error message is displayed.
 * Create a database to store all users' information.
 
 Acceptance Test:
-* Confirm the email/phone provided is right.
+* Confirm the email provided is right.
 * A registered user must be able to log in to PetBook and start exploring the features.
 
-## User Story 2: Uploading Pictures
-Users must be able to upload pictures of their pets to the PetBook.
+## User Story 2: Posting Thoughts
+Users must be able to post writing/thoughts on pets' topics to PetBook.
 
 **Priority: High**
 
@@ -38,21 +38,19 @@ Users must be able to upload pictures of their pets to the PetBook.
 **Core Feature**
 
 Sub Stories:
-As a user, I must be able to upload pictures of my pets to my account.
-
+As a user, I must be able to create, update, or delete my post inside PetBook. 
 Task Breakdown:
-* Create a section called the 'upload image' with the file explorer section inside the profile of users for uploading pictures.
-* Make a section to write the caption for the image.
-* Make an option for the cropping and editing image.
+* Create a section called the 'Create Post' which takes users in writing the title and text pets.
+* Make a section for Title to write the title.
+* Make a section for Text underneath Title.
 
 Acceptance Test:
-* Confirm the upload image section worked by uploading an image.
-* Confirm the caption section worked by writing some captions.
-
+* Confirm the Create Post section worked by going inside the section.
+* Confirm the Title and Test is working section by writing some phrases and posting it.
 
 
 ## User Story 3: Users activities in PetBook
-Users must be able to like, comment, and share pet pictures of other users added as friends.
+Users must be able to see other people's posts only. Users can only update or delete their post, but not others post.
 
 **Priority: High**
 
@@ -63,15 +61,15 @@ Users must be able to like, comment, and share pet pictures of other users added
 **Core Feature**
 
 Sub Stories:
-As a user, I must be able to like, comment, and share other people's posts.
+As a user, I must be able to read posts of others.
 
 Task Breakdown:
-* Create a section with like, comment, and share options available automatically underneath the pictures after pictures are uploaded by users.
-* Create a message tab for the comment section when someone wishes to comment on a picture.
+* Create a section with the title of the post, author's name, published date, and text written by the author.
+* Manage the section in such a way that if the post is created by the account holder, flash the update and delete option inside the posts.
 
 Acceptance Test:
-* check to confirm by liking, commenting, and sharing the image of other users.
-* Confirm the comment section works by typing few sentences.
+* check by clicking the post of other users.
+* check by clicking your own posts.
 
         
 
