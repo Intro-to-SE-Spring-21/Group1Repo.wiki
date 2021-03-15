@@ -26,7 +26,7 @@ Acceptance Test:
 * Confirm the email provided is right.
 * A registered user must be able to log in to PetBook and start exploring the features.
 
-## User Story 2: Posting Thoughts
+## User Story 2: Posting Thoughts 
 Users must be able to post writing/thoughts on pets' topics to PetBook.
 
 **Priority: High**
@@ -38,11 +38,14 @@ Users must be able to post writing/thoughts on pets' topics to PetBook.
 **Core Feature**
 
 Sub Stories:
-As a user, I must be able to create, update, or delete my post inside PetBook. 
+As a user, I must be able to create, update, or delete my post inside PetBook.
+
 Task Breakdown:
 * Create a section called the 'Create Post' which takes users in writing the title and text pets.
 * Make a section for Title to write the title.
 * Make a section for Text underneath Title.
+
+
 
 Acceptance Test:
 * Confirm the Create Post section worked by going inside the section.
@@ -62,14 +65,16 @@ Users must be able to see other people's posts only. Users can only update or de
 
 Sub Stories:
 As a user, I must be able to read posts of others.
+As a user, I must be able to upload my profile picture inside PetBook.
 
 Task Breakdown:
 * Create a section with the title of the post, author's name, published date, and text written by the author.
 * Manage the section in such a way that if the post is created by the account holder, flash the update and delete option inside the posts.
-
+* Make a section named Account for handling account information of users, eg: uploading profile pictures. 
 Acceptance Test:
 * check by clicking the post of other users.
 * check by clicking your own posts.
+* check by clicking the upload picture option.
 
         
 
