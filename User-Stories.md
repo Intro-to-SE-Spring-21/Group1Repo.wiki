@@ -71,6 +71,7 @@ Task Breakdown:
 * Create a section with the title of the post, author's name, published date, and text written by the author.
 * Manage the section in such a way that if the post is created by the account holder, flash the update and delete option inside the posts.
 * Make a section named Account for handling account information of users, eg: uploading profile pictures. 
+
 Acceptance Test:
 * check by clicking the post of other users.
 * check by clicking your own posts.
