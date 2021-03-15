@@ -19,3 +19,8 @@
 * Team is facing difficulties in user stories 2 and 3. It is not been resolved yet. 
 * Finish user stories 2 and 3 before the next meetings.
 * Scheduled another meeting for 13th March at 7:00 pm.
+
+# Saturday, 13th March 2021
+* Met at a discord meeting at 7:00 pm.
+* Solved the issues of user story 2 and user story 3. 
+* Scheduled another meeting after testing the application on Wednesday, 17th March.
