@@ -33,5 +33,5 @@
 * Met at a discord meeting at 7:00 pm.
 * Updated each other's work.
 * Discussed on remaining work to finish before sprint 2.
-* Scheduled another meeting for 30th February at 7:00 pm.
+* Scheduled another meeting for 2nd March at 7:00 pm.
 
