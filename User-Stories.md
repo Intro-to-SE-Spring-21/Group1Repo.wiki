@@ -65,7 +65,6 @@ Users must be able to see other people's posts only. Users can only update or de
 
 Sub Stories:
 As a user, I must be able to read posts of others.
-As a user, I must be able to upload my profile picture inside PetBook.
 
 Task Breakdown:
 * Create a section with the title of the post, author's name, published date, and text written by the author.
