@@ -3,10 +3,10 @@
 
 User Story 1:
 
-https://github.com/Intro-to-SE-Spring-21/Group1Repo/blob/main/Class%26Sequence_Diagrams/classdiagramuserstoryI.jpg
+https://github.com/Intro-to-SE-Spring-21/Group1Repo/blob/main/Class%26Sequence_Diagrams/UserStoryIClassDiagram.jpg
 
 
-https://github.com/Intro-to-SE-Spring-21/Group1Repo/blob/main/Class%26Sequence_Diagrams/SequencediagramuserstoryI.jpg
+https://github.com/Intro-to-SE-Spring-21/Group1Repo/blob/main/Class%26Sequence_Diagrams/UserStoryISequenceDiagram.png
 
 User Story 2:
 
