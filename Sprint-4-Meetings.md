@@ -15,7 +15,7 @@
 * Team is still working on features.
 * Scheduled another meeting to test the application on 3rd April 2021 
 
-#Saturday, 3rd April 2021
+# Saturday, 3rd April 2021
 * Failure on adding two features.
 * Unsuccessful Testing on adding two features.
 * Nishan added the profile picture update feature. And, the testing was successful as well.
